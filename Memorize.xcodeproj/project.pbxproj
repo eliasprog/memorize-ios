@@ -1,0 +1,465 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		DE4FCE972C45AE22005619CE /* GridHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE4FCE962C45AE22005619CE /* GridHelper.swift */; };
+		DE4FCE9A2C45C30F005619CE /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE4FCE992C45C30F005619CE /* Constants.swift */; };
+		DE4FCE9D2C45E566005619CE /* MemoryGameDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE4FCE9C2C45E566005619CE /* MemoryGameDataSource.swift */; };
+		DE4FCE9F2C45E8C5005619CE /* Pie.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE4FCE9E2C45E8C5005619CE /* Pie.swift */; };
+		DE4FCEA12C45F9D8005619CE /* Cardify.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE4FCEA02C45F9D8005619CE /* Cardify.swift */; };
+		DE8BA2E32C474247001C1BED /* CardViewContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE8BA2E22C474247001C1BED /* CardViewContent.swift */; };
+		DEB7EA0C2C45A76000ADCFDC /* AspectVGrid.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEB7EA0B2C45A76000ADCFDC /* AspectVGrid.swift */; };
+		DED4564B2C46F76B00CE4395 /* FlyingNumber.swift in Sources */ = {isa = PBXBuildFile; fileRef = DED4564A2C46F76B00CE4395 /* FlyingNumber.swift */; };
+		DEDBC7842C43510800417249 /* MemorizeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEDBC7832C43510800417249 /* MemorizeApp.swift */; };
+		DEDBC7862C43510800417249 /* EmojiMemoryGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEDBC7852C43510800417249 /* EmojiMemoryGameView.swift */; };
+		DEDBC7882C43510900417249 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DEDBC7872C43510900417249 /* Assets.xcassets */; };
+		DEDBC78B2C43510900417249 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DEDBC78A2C43510900417249 /* Preview Assets.xcassets */; };
+		DEDBC7922C4375D300417249 /* MemoryGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEDBC7912C4375D300417249 /* MemoryGame.swift */; };
+		DEDBC7942C43784B00417249 /* EmojiMemoryGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEDBC7932C43784B00417249 /* EmojiMemoryGame.swift */; };
+		DEF195112C444D27002E635A /* CardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEF195102C444D27002E635A /* CardView.swift */; };
+		DEF195172C448BC8002E635A /* ControlsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEF195162C448BC8002E635A /* ControlsView.swift */; };
+		DEF195192C4492D9002E635A /* CardGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEF195182C4492D9002E635A /* CardGridView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		DE4FCE962C45AE22005619CE /* GridHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GridHelper.swift; sourceTree = "<group>"; };
+		DE4FCE992C45C30F005619CE /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		DE4FCE9C2C45E566005619CE /* MemoryGameDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryGameDataSource.swift; sourceTree = "<group>"; };
+		DE4FCE9E2C45E8C5005619CE /* Pie.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pie.swift; sourceTree = "<group>"; };
+		DE4FCEA02C45F9D8005619CE /* Cardify.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Cardify.swift; sourceTree = "<group>"; };
+		DE8BA2E22C474247001C1BED /* CardViewContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardViewContent.swift; sourceTree = "<group>"; };
+		DEB7EA0B2C45A76000ADCFDC /* AspectVGrid.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AspectVGrid.swift; sourceTree = "<group>"; };
+		DED4564A2C46F76B00CE4395 /* FlyingNumber.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlyingNumber.swift; sourceTree = "<group>"; };
+		DEDBC7802C43510800417249 /* Memorize.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Memorize.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DEDBC7832C43510800417249 /* MemorizeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemorizeApp.swift; sourceTree = "<group>"; };
+		DEDBC7852C43510800417249 /* EmojiMemoryGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmojiMemoryGameView.swift; sourceTree = "<group>"; };
+		DEDBC7872C43510900417249 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		DEDBC78A2C43510900417249 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		DEDBC7912C4375D300417249 /* MemoryGame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryGame.swift; sourceTree = "<group>"; };
+		DEDBC7932C43784B00417249 /* EmojiMemoryGame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmojiMemoryGame.swift; sourceTree = "<group>"; };
+		DEF195102C444D27002E635A /* CardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardView.swift; sourceTree = "<group>"; };
+		DEF195162C448BC8002E635A /* ControlsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlsView.swift; sourceTree = "<group>"; };
+		DEF195182C4492D9002E635A /* CardGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardGridView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DEDBC77D2C43510800417249 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		DE4FCE952C45AE11005619CE /* Helpers */ = {
+			isa = PBXGroup;
+			children = (
+				DE4FCE962C45AE22005619CE /* GridHelper.swift */,
+			);
+			path = Helpers;
+			sourceTree = "<group>";
+		};
+		DE4FCE982C45C303005619CE /* Constants */ = {
+			isa = PBXGroup;
+			children = (
+				DE4FCE992C45C30F005619CE /* Constants.swift */,
+			);
+			path = Constants;
+			sourceTree = "<group>";
+		};
+		DE4FCE9B2C45E543005619CE /* DataSource */ = {
+			isa = PBXGroup;
+			children = (
+				DE4FCE9C2C45E566005619CE /* MemoryGameDataSource.swift */,
+			);
+			path = DataSource;
+			sourceTree = "<group>";
+		};
+		DEDBC7772C43510800417249 = {
+			isa = PBXGroup;
+			children = (
+				DEDBC7822C43510800417249 /* Memorize */,
+				DEDBC7812C43510800417249 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DEDBC7812C43510800417249 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DEDBC7802C43510800417249 /* Memorize.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DEDBC7822C43510800417249 /* Memorize */ = {
+			isa = PBXGroup;
+			children = (
+				DE4FCE9B2C45E543005619CE /* DataSource */,
+				DE4FCE982C45C303005619CE /* Constants */,
+				DE4FCE952C45AE11005619CE /* Helpers */,
+				DEF195132C4454B8002E635A /* App */,
+				DEF195152C4454D1002E635A /* Model */,
+				DEF195142C4454C1002E635A /* ViewModel */,
+				DEF195122C4454A2002E635A /* View */,
+				DEDBC7872C43510900417249 /* Assets.xcassets */,
+				DEDBC7892C43510900417249 /* Preview Content */,
+			);
+			path = Memorize;
+			sourceTree = "<group>";
+		};
+		DEDBC7892C43510900417249 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				DEDBC78A2C43510900417249 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		DEF195122C4454A2002E635A /* View */ = {
+			isa = PBXGroup;
+			children = (
+				DEF1951A2C44945C002E635A /* Components */,
+				DEF195102C444D27002E635A /* CardView.swift */,
+				DEF195162C448BC8002E635A /* ControlsView.swift */,
+				DEF195182C4492D9002E635A /* CardGridView.swift */,
+				DEDBC7852C43510800417249 /* EmojiMemoryGameView.swift */,
+				DE4FCE9E2C45E8C5005619CE /* Pie.swift */,
+				DE4FCEA02C45F9D8005619CE /* Cardify.swift */,
+				DED4564A2C46F76B00CE4395 /* FlyingNumber.swift */,
+				DE8BA2E22C474247001C1BED /* CardViewContent.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		DEF195132C4454B8002E635A /* App */ = {
+			isa = PBXGroup;
+			children = (
+				DEDBC7832C43510800417249 /* MemorizeApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		DEF195142C4454C1002E635A /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				DEDBC7932C43784B00417249 /* EmojiMemoryGame.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		DEF195152C4454D1002E635A /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				DEDBC7912C4375D300417249 /* MemoryGame.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		DEF1951A2C44945C002E635A /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				DEB7EA0B2C45A76000ADCFDC /* AspectVGrid.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DEDBC77F2C43510800417249 /* Memorize */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DEDBC78E2C43510900417249 /* Build configuration list for PBXNativeTarget "Memorize" */;
+			buildPhases = (
+				DEDBC77C2C43510800417249 /* Sources */,
+				DEDBC77D2C43510800417249 /* Frameworks */,
+				DEDBC77E2C43510800417249 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Memorize;
+			productName = Memorize;
+			productReference = DEDBC7802C43510800417249 /* Memorize.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DEDBC7782C43510800417249 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					DEDBC77F2C43510800417249 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = DEDBC77B2C43510800417249 /* Build configuration list for PBXProject "Memorize" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = DEDBC7772C43510800417249;
+			productRefGroup = DEDBC7812C43510800417249 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DEDBC77F2C43510800417249 /* Memorize */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DEDBC77E2C43510800417249 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DEDBC78B2C43510900417249 /* Preview Assets.xcassets in Resources */,
+				DEDBC7882C43510900417249 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DEDBC77C2C43510800417249 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DEB7EA0C2C45A76000ADCFDC /* AspectVGrid.swift in Sources */,
+				DED4564B2C46F76B00CE4395 /* FlyingNumber.swift in Sources */,
+				DEDBC7862C43510800417249 /* EmojiMemoryGameView.swift in Sources */,
+				DEDBC7842C43510800417249 /* MemorizeApp.swift in Sources */,
+				DEDBC7922C4375D300417249 /* MemoryGame.swift in Sources */,
+				DEF195192C4492D9002E635A /* CardGridView.swift in Sources */,
+				DE4FCE9D2C45E566005619CE /* MemoryGameDataSource.swift in Sources */,
+				DE4FCEA12C45F9D8005619CE /* Cardify.swift in Sources */,
+				DE4FCE9F2C45E8C5005619CE /* Pie.swift in Sources */,
+				DE4FCE9A2C45C30F005619CE /* Constants.swift in Sources */,
+				DEDBC7942C43784B00417249 /* EmojiMemoryGame.swift in Sources */,
+				DE8BA2E32C474247001C1BED /* CardViewContent.swift in Sources */,
+				DEF195172C448BC8002E635A /* ControlsView.swift in Sources */,
+				DE4FCE972C45AE22005619CE /* GridHelper.swift in Sources */,
+				DEF195112C444D27002E635A /* CardView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		DEDBC78C2C43510900417249 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		DEDBC78D2C43510900417249 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		DEDBC78F2C43510900417249 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Memorize/Preview Content\"";
+				DEVELOPMENT_TEAM = VV557L4WY2;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.elias.Memorize;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DEDBC7902C43510900417249 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Memorize/Preview Content\"";
+				DEVELOPMENT_TEAM = VV557L4WY2;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.elias.Memorize;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		DEDBC77B2C43510800417249 /* Build configuration list for PBXProject "Memorize" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DEDBC78C2C43510900417249 /* Debug */,
+				DEDBC78D2C43510900417249 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DEDBC78E2C43510900417249 /* Build configuration list for PBXNativeTarget "Memorize" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DEDBC78F2C43510900417249 /* Debug */,
+				DEDBC7902C43510900417249 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DEDBC7782C43510800417249 /* Project object */;
+}
